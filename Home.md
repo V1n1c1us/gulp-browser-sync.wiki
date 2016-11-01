@@ -1,8 +1,8 @@
+#Small Project Using Node.js + GULP with the plugin: Browser Sync
+
 ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1GYyIxsTvls5GsTYG5JCqxb7VQuJzqupFqXrh6Gd8VGl8fobJMLp28ccd)
 
 ***
-## Small Project Using Node.js + GULP with the plugin: Browser Sync
-
 ###Step 1:
 
 >1. Install Node.js
